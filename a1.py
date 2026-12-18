@@ -3,7 +3,7 @@ import pandas as pd
 
 st.title("raj")
 
-path = r"C:\users\admin\Downloads\50_Startups.csv"
+path = "50_Startups.csv"
 df = pd.read_csv(path)
 
 rows = st.number_input("Rows to preview", min_value=1, max_value=len(df), value=12)
